@@ -1,6 +1,6 @@
 # Hi there, I'm Anand! 👋
 
-I'm a Front End Web developer from Kozhikode, currently studying MCA in Kochi.
+I'm a Front End Web developer from Kerala.
 
 - 🌱 I’m currently learning: Python Flask, React.js, MongoDB
 - 💡 Going to Explore: Machine Learning, Data Science, AI, Cloud Technologies, Mobile App Development, Firebase, FastAPI
